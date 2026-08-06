@@ -1,0 +1,22 @@
+[project]
+name = "fast-lcms"
+version = "0.1.0"
+description = "Unified environment for preprocessing and sketch evaluation"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "matplotlib==3.10.8",
+    "mmh3==5.2.0",
+    "numpy==1.26.4",
+    "tensorboard==2.20.0",
+    "torch==2.1.2",
+    "tqdm==4.67.3",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu121"
+url = "https://download.pytorch.org/whl/cu121"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu121" }

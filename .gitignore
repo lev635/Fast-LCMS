@@ -1,0 +1,38 @@
+# Python environments / cache
+.venv/
+**/.venv/
+.uv_cache/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Logs / temporary files
+*.log
+nohup.out
+*.tmp
+*.temp
+tmp/
+
+# Experiment artifacts (root)
+/datasets/
+/datasets_raw/
+/models/
+
+# Experiment artifacts (nested)
+**/results/
+**/predictions/
+**/logs/
+**/summaries/
+**/checkpoints/
+**/log/
+
+# Editor / OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
